@@ -4,7 +4,7 @@ A small desktop app that turns a YouTube link into a direct media URL. Paste a l
 
 Built with C++ and Qt 6 (QML for the UI, a C++ backend for the logic).
 
-[image](/screenshots/screenshot.png)
+![image](screenshots/screenshot.png)
 
 ## Features
 
