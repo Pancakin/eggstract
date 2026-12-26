@@ -25,11 +25,11 @@ Built with C++ and Qt 6 (QML for the UI, a C++ backend for the logic).
 ## Build
 
 ```sh
-git clone <your-repo-url>
-cd <repo-folder>
-cmake -S . -B build
+git clone https://github.com/Pancakin/eggstract.git
+cd eggstract
+cmake -B build -G Ninja
 cmake --build build
-./build/<executable-name>
+./build/eggstract
 ```
 
 ## Usage
